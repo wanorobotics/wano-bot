@@ -1,0 +1,7 @@
+# Working archive of the design (several GB): stays local.
+/doc/
+# Fusion archives exceed GitHub's 100 MB limit: attach them to releases.
+*.f3d
+*.f3z
+*.blend1
+.DS_Store

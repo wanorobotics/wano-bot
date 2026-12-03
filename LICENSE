@@ -1,0 +1,17 @@
+Wano Bot is published under two licences. Copyright 2026 Wano Robotics.
+
+Hardware: CERN Open Hardware Licence Version 2 - Weakly Reciprocal
+(LICENSES/CERN-OHL-W-2.0.txt)
+    hardware/  electronics/  docs/  media/
+    meshes in description/ and simulation/
+
+Software: Apache License 2.0
+(LICENSES/Apache-2.0.txt)
+    firmware/  software/
+    everything in description/ and simulation/ that is not a mesh
+
+Other files at the root: Apache License 2.0.
+Datasets carry the licence stated on their own page.
+
+Third-party parts keep their own licences: see THIRD-PARTY.md.
+The names Wano, Wano Robotics and Wano Bot and the logos are not licensed.
