@@ -39,7 +39,7 @@ Il est pensé pour être **abordable et facile à monter**. L’essentiel s’**
 
 ## Pourquoi Wano Bot
 
-- **Deux bras** : l’un ouvre le placard, l’autre saisit et range. Deux [reBot Arm B601-RS](https://github.com/Seeed-Projects/reBot-DevArm) à 6 axes, eux-mêmes open source.
+- **Deux bras** : l’un ouvre le placard, l’autre saisit et range. Deux **[reBot Arm B601-RS de Seeed Studio](https://www.seeedstudio.com/reBot-Arm-B601-RS-Bundle-p-6898.html?utm_source=wanorobotics.com&utm_medium=github&utm_campaign=wano-bot)** à 6 axes, eux-mêmes [open source](https://github.com/Seeed-Projects/reBot-DevArm). C’est là qu’ils s’achètent.
 - **Il atteint les objets en hauteur** : une colonne télescopique ajoute 500 mm.
 - **Il se déplace dans toutes les directions** : trois roues omnidirectionnelles sur une base triangulaire compacte.
 - **Il transporte** : un plateau amovible derrière les épaules.
@@ -121,6 +121,7 @@ Ce qui reste à faire et à choisir : [TODO.md](TODO.md) (en anglais).
 
 - Versions `MAJEURE.MINEURE.CORRECTIF` : [VERSIONING.md](VERSIONING.md), [journal](CHANGELOG.md).
 - Matériel : [CERN-OHL-W-2.0](LICENSES/CERN-OHL-W-2.0.txt). Code : [Apache-2.0](LICENSES/Apache-2.0.txt). Par dossier : [LICENSE](LICENSE).
-- Pièces tierces : [THIRD-PARTY.md](THIRD-PARTY.md). Les bras montrés sont conçus par Seeed Studio.
+- Pièces tierces : [THIRD-PARTY.md](THIRD-PARTY.md). Les bras montrés sont conçus et vendus par [Seeed Studio](https://www.seeedstudio.com/reBot-Arm-B601-RS-Bundle-p-6898.html?utm_source=wanorobotics.com&utm_medium=github&utm_campaign=wano-bot).
+- Images, fonds et modèle 3D pour parler du robot : [kit de communication](media/kit).
 
 <sub>Mots-clés : robot open source, robot pas cher, robot abordable, robot à deux bras, robot bimanuel, manipulateur mobile, robot domestique, robot de cuisine, robot élévateur, robot imprimé en 3D, imprimante 3D de maison, impression FDM, robot omnidirectionnel, apprentissage par imitation, téléopération, MuJoCo, URDF.</sub>

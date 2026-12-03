@@ -45,7 +45,7 @@ At 63 kg, each wheel carries about 21 kg at rest, more when the arms reach out. 
 
 ## 3. Choose power, safety and electronics
 
-The [reBot arms](https://www.seeedstudio.com/reBot-Arm-B601-RS-Bundle-p-6898.html) need 48 V, 15 A each. The volume reserved for the battery is 182 × 105 × 45 mm. A 24 V 20 Ah LiFePO4 pack is listed around [$360 to $370](https://www.bioennopower.com/products/24v-20ah-lfp-battery-black-pvc-pack-charger), and one listing gives about 224 × 119 × 175 mm: it would not fit.
+The [reBot arms](https://www.seeedstudio.com/reBot-Arm-B601-RS-Bundle-p-6898.html?utm_source=wanorobotics.com&utm_medium=github&utm_campaign=wano-bot) need 48 V, 15 A each. The volume reserved for the battery is 182 × 105 × 45 mm. A 24 V 20 Ah LiFePO4 pack is listed around [$360 to $370](https://www.bioennopower.com/products/24v-20ah-lfp-battery-black-pvc-pack-charger), and one listing gives about 224 × 119 × 175 mm: it would not fit.
 
 - [ ] Which voltage: 24 V with a converter, or 48 V?
 - [ ] How long must the robot run, and what do the arms draw on average?
@@ -84,7 +84,7 @@ Known prices so far:
 
 | Part | Quantity | Price | Link |
 | --- | --- | --- | --- |
-| reBot Arm B601-RS, assembled with gripper | 2 | $1,799 each, without power supply | [Seeed Studio](https://www.seeedstudio.com/reBot-Arm-B601-RS-Bundle-p-6898.html) |
+| reBot Arm B601-RS, assembled with gripper | 2 | $1,799 each, without power supply | [Seeed Studio](https://www.seeedstudio.com/reBot-Arm-B601-RS-Bundle-p-6898.html?utm_source=wanorobotics.com&utm_medium=github&utm_campaign=wano-bot) |
 | Power adapter kit for the arm | 2 | $79 each | Same page |
 | RealSense D435 | 1 | $339.99 to €536.83 before tax | [Staples](https://www.staples.com/intel-realsense-d435-2mp-depth-camera-82635awgdvkprq/product_IM12GW462), [RS](https://de.rs-online.com/web/p/tiefenkameras/1720981) |
 | Heat-set inserts M3 × 5.7, pack of 100 | 1 | To check | [3DJake](https://www.3djake.com/ruthex/threaded-insert-m3-100-pieces) |

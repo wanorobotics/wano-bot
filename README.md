@@ -39,7 +39,7 @@ It is meant to be **affordable and easy to build**. Most of the robot is **bough
 
 ## Why Wano Bot
 
-- **Two arms**: one opens the cabinet, the other picks up and puts away. Two 6-axis [reBot Arm B601-RS](https://github.com/Seeed-Projects/reBot-DevArm), themselves open source.
+- **Two arms**: one opens the cabinet, the other picks up and puts away. Two 6-axis **[reBot Arm B601-RS from Seeed Studio](https://www.seeedstudio.com/reBot-Arm-B601-RS-Bundle-p-6898.html?utm_source=wanorobotics.com&utm_medium=github&utm_campaign=wano-bot)**, themselves [open source](https://github.com/Seeed-Projects/reBot-DevArm). Buy them there.
 - **It reaches up high**: a telescopic column adds 500 mm, so the same robot works at a drawer and at a wall cabinet.
 - **It moves in every direction**: three omnidirectional wheels on a compact triangular base.
 - **It carries**: a removable tray behind the shoulders.
@@ -154,6 +154,7 @@ What is left, and the choices to make: [TODO.md](TODO.md).
 
 - Releases follow `MAJOR.MINOR.PATCH`: [VERSIONING.md](VERSIONING.md), [changelog](CHANGELOG.md).
 - Hardware: [CERN-OHL-W-2.0](LICENSES/CERN-OHL-W-2.0.txt). Software: [Apache-2.0](LICENSES/Apache-2.0.txt). By folder: [LICENSE](LICENSE).
-- Sources and licences of third-party parts: [THIRD-PARTY.md](THIRD-PARTY.md). The arms shown are designed by Seeed Studio.
+- Sources and licences of third-party parts: [THIRD-PARTY.md](THIRD-PARTY.md). The arms shown are designed and sold by [Seeed Studio](https://www.seeedstudio.com/reBot-Arm-B601-RS-Bundle-p-6898.html?utm_source=wanorobotics.com&utm_medium=github&utm_campaign=wano-bot).
+- Pictures, backgrounds and 3D model to talk about the robot: [media kit](media/kit).
 
 <sub>Keywords: open-source robot, low-cost robot, affordable mobile manipulator, dual-arm robot, bimanual robot, two-arm robot, home robot, kitchen robot, household robot, service robot, lifting robot, robot with elevating column, omnidirectional robot, holonomic base, 3D printed robot, desktop 3D printer, home 3D printing, FDM, DIY robot, robot learning, imitation learning, embodied AI, physical AI, VLA, teleoperation, LeRobot, MuJoCo, URDF, reBot Arm B601.</sub>
